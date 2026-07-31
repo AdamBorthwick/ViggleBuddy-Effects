@@ -9,6 +9,10 @@ Tune filters in [ViggleDemo](https://github.com/AdamBorthwick/ViggleDemo), expor
 src/virtualBuddyExport.ts
 ```
 
+## Live demo
+
+https://adamborthwick.github.io/ViggleBuddy-Effects/
+
 ## Quick start
 
 ```bash
