@@ -1,7 +1,7 @@
 /**
  * Virtual Buddy settings export (effects)
  *
- * Replace this entire file with an Effects export from ViggleDemo:
+ * Replace this entire file with an Effects export from the authoring app:
  *   Export → Effects → Download settings
  *
  * See HANDOFF.md for the full steps.
@@ -11,7 +11,7 @@ export const virtualBuddyExport = {
   version: 1,
   preset: 'virtual-buddy',
   scope: 'effects',
-  repo: 'https://github.com/AdamBorthwick/ViggleBuddy-Effects',
+  repo: 'https://github.com/AdamBorthwick/virtual-buddy-effects',
   settings: {
     filter: 0,
     filterStrength: 1,
